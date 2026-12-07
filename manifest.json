@@ -1,0 +1,36 @@
+{
+  "manifest_version": 3,
+  "name": "Linked Info",
+  "version": "1.0.0",
+  "description": "Copy a full LinkedIn profile as one sheet-ready row (Alt+Shift+F) or readable text (Alt+Shift+T).",
+  "permissions": [
+    "activeTab",
+    "scripting"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "commands": {
+    "copy-row": {
+      "suggested_key": {
+        "default": "Alt+F",
+        "mac": "Alt+F"
+      },
+      "description": "Copy full profile as ONE tab-separated row (paste into a sheet)"
+    },
+    "copy-text": {
+      "suggested_key": {
+        "default": "Alt+T",
+        "mac": "Alt+T"
+      },
+      "description": "Copy full profile as readable text"
+    },
+    "copy-header": {
+      "suggested_key": {
+        "default": "Alt+H",
+        "mac": "Alt+H"
+      },
+      "description": "Copy the column header row (paste once at the top of your sheet)"
+    }
+  }
+}
